@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Maven Pro', sans-serif;
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 16px;
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+header {
+    padding: 16px 0;
+    border-bottom: 1px solid transparent;
+    margin-bottom: 32px;
+    background-color: #036908;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 22px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 8px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.clear {
+    clear: both;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.noticia img {
+    max-width: 100%;
+}
+
+.sobre a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.sobre img {
+    width: 100%;
+    max-width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+}
+
+.sobre-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.sobre h2 {
+    font-size: 28px;
+    padding-bottom: 12px;
+    color: #036908;
+}
+
+.sobre p {
+    font-size: 16px;
+    color: #000;
+    line-height: 1.5;
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 42px;
+}
+
+.produto {
+    background-color: #f3f2f2;
+    color: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.01);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.produto a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.produto img {
+    width: 100%;
+    display: block;
+}
+
+.produto .descricao {
+    padding: 12px;
+}
+
+.produto h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.produto p {
+    font-size: 14px;
+    color: #555;
+}
+
+section h2, section h3 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #036908;
+}
+
+.preco {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #036908;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+
+.btn-comprar {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #036908;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+
+.btn-comprar:hover {
+    background-color: #04ad0cf1;
+}
+
+@media (min-width: 641px) {
+    header .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header {
+        margin-bottom: 48px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .conteudo {
+        gap: 48px;
+    }
+
+    .sobre a {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .sobre img {
+        width: auto;
+        max-width: 320px;
+        margin-right: 32px;
+        margin-bottom: 0;
+    }
+
+    .sobre h2 {
+        font-size: 32px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        padding: 0;
+    }
+
+    header {
+        margin-bottom: 56px;
+    }
+
+    .conteudo {
+        gap: 56px;
+    }
+
+    .sobre img {
+        max-width: 520px;
+        margin-right: 56px;
+    }
+
+    .sobre h2 {
+        font-size: 36px;
+        padding-bottom: 16px;
+    }
+
+    .lista-produtos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
